@@ -1,17 +1,17 @@
-# fermus
+# Diáfono
 
-A new Flutter project.
+App de música móvil construida con Flutter.
 
-## Getting Started
+## Stack (Fase 1)
+- **Frontend:** Flutter (Material 3, tema oscuro "Liquid Glass").
+- **Persistencia offline:** base de datos local ligera (Hive o Isar) — se integrará en la Fase 2.
+- **Arquitectura:** Clean Architecture por feature (`data` / `domain` / `presentation`).
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Estructura
+```
+lib/
+├── core/            # constantes, router (HomeShell), utils (LiquidGlass, nav bar)
+├── features/        # inicio, buscar, biblioteca, perfil, reproductor
+│   └── <feature>/{data,domain,presentation/{screens,widgets}}
+└── themes/          # colores, tipografía y tema global
+```
